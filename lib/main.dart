@@ -13,7 +13,25 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         body: Center(
           child: Column(
-            children: [Text('Hello World!'), Text('Deuxième texte')],
+            children: [
+              Text('Hello World!'),
+              Text('Deuxième texte'),
+
+              Container(
+                margin: const EdgeInsets.all(20),
+                padding: const EdgeInsets.all(16),
+                decoration: BoxDecoration(
+                  color: Colors.blueAccent,
+                  borderRadius: BorderRadius.circular(12),
+                ),
+                child: const Text(
+                  'Boîte stylisée avec Container',
+                  style: TextStyle(color: Colors.white, fontSize: 18),
+                ),
+              ),
+
+              const Text(' autre texte ajouté après  Container'),
+            ],
           ),
         ),
       ),
