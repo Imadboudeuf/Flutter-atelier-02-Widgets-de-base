@@ -17,6 +17,7 @@ class MyApp extends StatelessWidget {
               Text('Hello World!'),
               Text('Deuxième texte'),
 
+              // Étape 3 : Container stylisé
               Container(
                 margin: const EdgeInsets.all(20),
                 padding: const EdgeInsets.all(16),
@@ -32,6 +33,7 @@ class MyApp extends StatelessWidget {
 
               const Text('Un autre texte ajouté après le Container'),
 
+              // Étape 4 : Stack superposé
               Stack(
                 alignment: Alignment.topRight,
                 children: [
@@ -41,6 +43,20 @@ class MyApp extends StatelessWidget {
                     "Superposé !",
                     style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
                   ),
+                ],
+              ),
+
+              const SizedBox(height: 20),
+
+              // 🔵 Étape 5 : Row avec 4 icônes
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceAround, // modifié
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: const [
+                  Icon(Icons.home, color: Colors.blue, size: 40),
+                  Icon(Icons.star, color: Colors.amber, size: 40),
+                  Icon(Icons.settings, color: Colors.grey, size: 40),
+                  Icon(Icons.phone, color: Colors.green, size: 40), // 4e icône
                 ],
               ),
             ],
