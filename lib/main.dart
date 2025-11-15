@@ -13,6 +13,7 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         body: Center(
           child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text('Hello World!'),
               Text('Deuxième texte'),
@@ -48,15 +49,29 @@ class MyApp extends StatelessWidget {
 
               const SizedBox(height: 20),
 
-              // 🔵 Étape 5 : Row avec 4 icônes
+              // Étape 5 : Row avec icônes
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround, // modifié
+                mainAxisAlignment: MainAxisAlignment.spaceAround,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: const [
                   Icon(Icons.home, color: Colors.blue, size: 40),
                   Icon(Icons.star, color: Colors.amber, size: 40),
                   Icon(Icons.settings, color: Colors.grey, size: 40),
-                  Icon(Icons.phone, color: Colors.green, size: 40), // 4e icône
+                  Icon(Icons.phone, color: Colors.green, size: 40),
+                ],
+              ),
+
+              const SizedBox(height: 20),
+
+              // 🔥 Étape 6 : Deuxième colonne
+              Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: const [
+                  Text('Titre principal', style: TextStyle(fontSize: 22)),
+                  SizedBox(height: 20),
+                  Text('Sous-titre ou description'),
+                  Icon(Icons.thumb_up, color: Colors.green, size: 40),
                 ],
               ),
             ],
