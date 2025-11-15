@@ -13,18 +13,18 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         body: Center(
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
+            mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Text('Hello World!'),
-              Text('Deuxième texte'),
+              const Text('Hello World!'),
+              const Text('Deuxième texte'),
 
-              // Étape 3 : Container stylisé
               Container(
-                margin: const EdgeInsets.all(20),
-                padding: const EdgeInsets.all(16),
+                margin: const EdgeInsets.all(30),
+                padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
-                  color: Colors.blueAccent,
-                  borderRadius: BorderRadius.circular(12),
+                  color: Colors.deepPurple,
+                  borderRadius: BorderRadius.circular(20),
                 ),
                 child: const Text(
                   'Boîte stylisée avec Container',
@@ -32,11 +32,10 @@ class MyApp extends StatelessWidget {
                 ),
               ),
 
-              const Text('Un autre texte ajouté après le Container'),
+              const Text('texte ajouté après le Container'),
 
-              // Étape 4 : Stack superposé
               Stack(
-                alignment: Alignment.topRight,
+                alignment: Alignment.bottomLeft,
                 children: [
                   Container(width: 200, height: 200, color: Colors.blue[100]),
                   const Icon(Icons.star, size: 100, color: Colors.amber),
@@ -47,11 +46,8 @@ class MyApp extends StatelessWidget {
                 ],
               ),
 
-              const SizedBox(height: 20),
-
-              // Étape 5 : Row avec icônes
               Row(
-                mainAxisAlignment: MainAxisAlignment.spaceAround,
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: const [
                   Icon(Icons.home, color: Colors.blue, size: 40),
@@ -61,9 +57,6 @@ class MyApp extends StatelessWidget {
                 ],
               ),
 
-              const SizedBox(height: 20),
-
-              // 🔥 Étape 6 : Deuxième colonne
               Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.center,
